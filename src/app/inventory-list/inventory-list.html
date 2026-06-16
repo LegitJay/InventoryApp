@@ -1,0 +1,36 @@
+  
+  <section>
+    <h3>Inventory List</h3>
+    <div *ngIf="filteredInventory.length === 0">No items found.</div>
+    <table *ngIf="filteredInventory.length > 0" border="1" cellpadding="6" cellspacing="0">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Category</th>
+          <th>Qty</th>
+          <th>Price</th>
+          <th>Image</th>
+          <th>Expiration</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr *ngFor="let item of filteredInventory">
+          <td>{{ item.productId }}</td>
+          <td>{{ item.productName }}</td>
+          <td>{{ item.category }}</td>
+          <td>{{ item.quantity }}</td>
+          <td>{{ item.price }}</td>
+          <td>
+            <a *ngIf="item.imageUrl" [href]="item.imageUrl" target="_blank">View</a>
+          </td>
+          <td>{{ item.expirationDate ? (item.expirationDate | date:'shortDate') : '' }}</td>
+          <td>
+            <button type="button" (click)="editProduct(item)">Edit</button>
+            <button type="button" (click)="deleteProduct(item.productId)">Delete</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </section>

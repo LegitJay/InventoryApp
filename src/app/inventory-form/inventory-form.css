@@ -1,0 +1,117 @@
+div {
+  max-width: 960px;
+  margin: 24px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+  padding: 0 16px;
+}
+
+section {
+  margin-bottom: 24px;
+  padding: 16px;
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+section h3 {
+  margin: 0 0 16px;
+  font-size: 1.1rem;
+  color: #1f4e79;
+}
+
+div > div {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+input,
+select {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #f9fbfd;
+  font-size: 0.95rem;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #6b8dd6;
+  box-shadow: 0 0 0 3px rgba(107, 141, 214, 0.12);
+}
+
+button {
+  width: auto;
+  padding: 10px 18px;
+  margin-right: 8px;
+  border: none;
+  border-radius: 6px;
+  background: #1f4e79;
+  color: white;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+button[type='button'] {
+  background: #6b7280;
+}
+
+button:hover {
+  opacity: 0.95;
+}
+
+button + button {
+  margin-left: 8px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  text-align: left;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  background: #f1f5f9;
+  color: #0f172a;
+  font-weight: 600;
+}
+
+tr:hover {
+  background: #f8fafc;
+}
+
+@media (max-width: 720px) {
+  div {
+    padding: 0 12px;
+  }
+
+  th,
+  td {
+    padding: 10px 8px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 8px;
+  }
+
+  button + button {
+    margin-left: 0;
+  }
+}

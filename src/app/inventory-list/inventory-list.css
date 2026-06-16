@@ -1,0 +1,62 @@
+:host {
+  display: block;
+}
+
+section {
+  margin-top: 12px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px 8px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+  font-weight: 600;
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+tr:hover {
+  background: #f8fafc;
+}
+
+button {
+  padding: 6px 10px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+button[type='button'] {
+  margin-right: 6px;
+}
+
+button:first-of-type {
+  background: #2563eb;
+  color: white;
+}
+
+button:last-of-type {
+  background: #ef4444;
+  color: white;
+}
+
+@media (max-width: 720px) {
+  th,
+  td {
+    padding: 8px 6px;
+  }
+
+  button {
+    width: 100%;
+    margin-bottom: 6px;
+  }
+}
